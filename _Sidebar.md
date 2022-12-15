@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [开始前的准备工作](https://github.com/NPUcraft/LingCat-bot-nb/wiki/Download)
+* [开始前的准备工作](https://github.com/NPUcraft/LingCat-bot-nb/wiki/%E5%BC%80%E5%A7%8B%E5%89%8D%E7%9A%84%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)
 * [配置说明]()
 * [开始使用]()
 * [启用功能和分配权限]()
